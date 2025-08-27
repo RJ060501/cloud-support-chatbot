@@ -1,71 +1,45 @@
-# Getting Started with Create React App
+Cloud Support FAQ Chatbot
+A chatbot built with Amazon Lex and Node.js, containerized with Docker, and deployed on Vercel. Answers AWS-related FAQs (e.g., "What is EC2?").
+Technologies
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Amazon Lex (V2)
+Node.js, Express
+Docker
+Vercel
 
-## Available Scripts
+Setup
 
-In the project directory, you can run:
+AWS Lex:
+Create a bot named CloudSupportBot in Lex V2 (us-west-2).
+Add AwsFaq intent with utterances like "What is EC2?".
+Build and test in Lex console.
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Node.js App:
+Install dependencies: npm install.
+Create .env with AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, AWS_REGION, LEX_BOT_ID, LEX_BOT_ALIAS_ID.
+Test locally: node app.js.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+Docker:
+Build: docker build -t cloud-support-chatbot ..
+Run: docker-compose up.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+Vercel:
+Push to GitHub and deploy via Vercel.
+Add environment variables in Vercel dashboard.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Screenshots
 
-### `npm run eject`
+Chat interface: 
+Lex console: 
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Troubleshooting
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Issue: Lex returns "Access Denied."
+Solution: Verify IAM user has AmazonLexFullAccess policy.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# cloud-support-chatbot
+Live Demo
